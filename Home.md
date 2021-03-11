@@ -9,3 +9,6 @@ Recomendamos rodar o repositório localmente e checar se as alterações não qu
 - Ter o Docker-Compose instalado. [clique aqui](https://docs.docker.com/compose/install/) para ver as intruções.
 
 ## Como Rodar
+
+- docker-compose build
+- docker-compose up
