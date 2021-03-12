@@ -11,5 +11,5 @@ Recomendamos rodar o repositório localmente e checar se as alterações não qu
 ## Como Rodar
 Abra o terminal e rode os seguintes comandos:
 
-- docker-compose build
-- docker-compose up
+- sudo docker-compose build
+- sudo docker-compose up
