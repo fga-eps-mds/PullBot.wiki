@@ -9,7 +9,7 @@ Recomendamos rodar o repositório localmente e checar se as alterações não qu
 - Ter o Docker-Compose instalado. [clique aqui](https://docs.docker.com/compose/install/) para ver as intruções.
 
 ## Como Rodar
-Abra o terminal e rode os seguintes comandos:
+Abra o terminal dentro da pasta do projeto e rode os seguintes comandos:
 
 - sudo docker-compose build
 - sudo docker-compose up
